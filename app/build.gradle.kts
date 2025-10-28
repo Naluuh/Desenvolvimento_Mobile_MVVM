@@ -1,5 +1,3 @@
-// build.gradle.kts (no módulo app)
-
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -55,6 +53,8 @@ dependencies {
     implementation("androidx.core:core-ktx:1.10.1")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.6.1")
     implementation("androidx.activity:activity-compose:1.7.2")
+
+    // Compose BOM garante compatibilidade automática das libs Compose
     implementation(platform("androidx.compose:compose-bom:2023.09.00"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-graphics")
@@ -65,6 +65,7 @@ dependencies {
     // Room
     implementation("androidx.room:room-runtime:2.5.2")
     implementation("androidx.room:room-ktx:2.5.2")
+    implementation(libs.androidx.room.common.jvm)
     ksp("androidx.room:room-compiler:2.5.2")
 
     testImplementation("junit:junit:4.13.2")

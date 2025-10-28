@@ -1,4 +1,4 @@
-package com.example.myapplication 
+package com.example.myapplication
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
